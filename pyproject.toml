@@ -1,0 +1,35 @@
+[project]
+name = "trade"
+version = "1.0.0"
+description = "Standalone read-only Trading monitor, AI picker server, and Waerhouse extension"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.10",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials>=6.8", "PySide6-Addons>=6.8"]
+dev = ["pytest>=8.0", "pytest-qt>=4.4"]
+
+[project.scripts]
+trade-server = "trade.server:main"
+trade-gui = "trade.ui.standalone_window:main"
+
+[project.entry-points."waerhouse.extensions"]
+trade = "trade.waerhouse_ext:get_extension"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["trade*"]
+
+[tool.setuptools.package-data]
+trade = ["mobile_web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"

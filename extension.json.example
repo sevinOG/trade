@@ -1,0 +1,26 @@
+{
+  "id": "trade",
+  "label": "Trade",
+  "icon_svg": "<path d=\"M4 17l5-5 3 3 7-8\"/><path d=\"M15 7h4v4\"/>",
+  "base_url": "http://127.0.0.1:18421",
+  "health_path": "/api/v1/health",
+  "api_prefix": "/api/v1/trading",
+  "mobile_module": "trading.js",
+  "mobile_css": "trading.css",
+  "nav_order": 50,
+  "description": "Read-only Trading status monitor, research shadows, and AI picker (standalone server).",
+  "standalone": {
+    "launch": [
+      "{pythonw}",
+      "{dir}/launch_trade.pyw"
+    ],
+    "cwd": "{dir}",
+    "detect": [
+      "{dir}/launch_trade.pyw"
+    ],
+    "dir": "%USERPROFILE%/Trade",
+    "repo": "sevinOG/trade",
+    "private": false,
+    "install_url": "https://github.com/sevinOG/trade"
+  }
+}

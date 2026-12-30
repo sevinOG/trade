@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "updated_ts": "2030-01-02T16:00:00",
+  "sniper_research": {
+    "candidates_today": 20,
+    "candidates_7d": 100,
+    "rejection_counts_today": {
+      "holder_quality": 5,
+      "liquidity": 4,
+      "mint_age": 3,
+      "sniper_tax": 1
+    },
+    "rejection_counts_7d": {
+      "holder_quality": 30,
+      "liquidity": 20,
+      "mint_age": 10,
+      "sniper_tax": 5,
+      "future_filter": 2
+    },
+    "hq_pass_today": 7,
+    "hq_pass_7d": 33,
+    "last_20_rejections": [
+      {
+        "mint": "Fake1zZQDZ557C1GQKA1NnmaMF2pu8kApqa1NwYjSPF",
+        "filter": "holder_quality",
+        "reason": "synthetic example: top holder 30%",
+        "api_key": "should-not-appear"
+      },
+      {
+        "mint": "Fakedx7X3qRhBF6jKvbH5qptEpXPUMkibubv9bbnV3u",
+        "filter": "liquidity",
+        "reason": "synthetic example: pool too thin"
+      }
+    ],
+    "note": "Synthetic extra sniper field"
+  },
+  "kalshi_weather_shadow": {
+    "open_positions_count": 2,
+    "open_positions": [
+      {
+        "market": "FAKE-WEATHER-MARKET",
+        "side": "yes",
+        "qty": 2
+      }
+    ],
+    "today_pnl_usd": 6.0,
+    "today_baseline_pnl_usd": 2.0,
+    "cumulative_pnl_usd": 30.0,
+    "cumulative_baseline_pnl_usd": 15.0,
+    "settled_trades": 10,
+    "wins": 6,
+    "last_scan_ts": "2030-01-02T15:55:00",
+    "last_settle_ts": "2030-01-02T12:00:00",
+    "paper": true
+  },
+  "smallcap_shadows": {
+    "original_shadow": {
+      "cumulative_pnl_usd": 50.0,
+      "today_pnl_usd": 5.0,
+      "equity_usd": 1050.0,
+      "wins": 4
+    },
+    "variant_rvol_pullback": {
+      "cumulative_pnl_usd": -20.0,
+      "today_pnl_usd": -2.0,
+      "return_pct": -2.0
+    },
+    "spy_benchmark": {
+      "cumulative_return_pct": 2.0,
+      "today_return_pct": 1.0,
+      "equity_usd": 1020.0
+    },
+    "note": "inner shapes stay unknown-tolerant"
+  },
+  "future_section": {
+    "hello": "world"
+  }
+}

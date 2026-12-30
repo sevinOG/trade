@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "updated_at": "2030-01-02T16:00:00Z",
+ "components": {
+  "sniper": {
+   "state": "ok",
+   "label": "Memecoin sniper (synthetic example, $500 cap)",
+   "heartbeat_at": "2030-01-02T16:00:00Z",
+   "detail": "Synthetic data; equity $520.00; 0 open; armed=yes, killed=no",
+   "stale_after_s": 300
+  },
+  "watchdog": {
+   "state": "off",
+   "label": "PC failover watchdog (exits only)",
+   "heartbeat_at": null,
+   "detail": "Synthetic data; reported by the PC-side exporter",
+   "stale_after_s": 300
+  },
+  "stock_pilot": {
+   "state": "ok",
+   "label": "Stock pilot (synthetic example, $1000 cap)",
+   "heartbeat_at": "2029-12-31T16:00:00Z",
+   "detail": "Synthetic data; equity $1010.00; holds FAKESTK, FAKEBOND",
+   "stale_after_s": 259200
+  },
+  "paper_stock": {
+   "state": "ok",
+   "label": "Paper stock desk",
+   "heartbeat_at": "2029-12-31T16:00:00Z",
+   "detail": "Synthetic data; equity $10050.00; 2 positions; paper only",
+   "stale_after_s": 259200
+  },
+  "paper_crypto": {
+   "state": "ok",
+   "label": "Paper crypto desk",
+   "heartbeat_at": "2030-01-02T15:50:00Z",
+   "detail": "Synthetic data; equity $2000.00; 0 open; paper only",
+   "stale_after_s": 900
+  }
+ },
+ "pnl": {
+  "currency": "USD",
+  "realized_today": 15.0,
+  "unrealized": 0.0,
+  "by_component": {
+   "sniper": {
+    "equity_usd": 520.0,
+    "realized_today": 10.0,
+    "unrealized": 0.0,
+    "total": 20.0,
+    "open_positions": 0,
+    "armed": true,
+    "killed": false,
+    "cap_usd": 500.0,
+    "live": true
+   },
+   "stock_pilot": {
+    "equity_usd": 1010.0,
+    "realized_today": 5.0,
+    "unrealized": null,
+    "total": 10.0,
+    "open_positions": 2,
+    "armed": true,
+    "killed": false,
+    "event_tilt": true,
+    "cap_usd": 1000.0,
+    "live": true
+   },
+   "paper_stock": {
+    "equity_usd": 10050.0,
+    "realized_today": 25.0,
+    "unrealized": null,
+    "total": 50.0,
+    "open_positions": 2,
+    "killed": false,
+    "live": false
+   },
+   "paper_crypto": {
+    "equity_usd": 2000.0,
+    "realized_today": 0.0,
+    "unrealized": null,
+    "total": 0.0,
+    "open_positions": 0,
+    "armed": true,
+    "killed": false,
+    "halted": false,
+    "live": false
+   }
+  }
+ }
+}
